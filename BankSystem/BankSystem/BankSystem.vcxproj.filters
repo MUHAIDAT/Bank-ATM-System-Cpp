@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{cd10f607-e8fb-4f3f-8f4d-ec89aa9da412}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DataAccess">
+      <UniqueIdentifier>{8f407a2e-f05e-478f-912f-81d19ac50e80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Services">
+      <UniqueIdentifier>{154dca65-6579-4fa7-ab27-4ee10fdd6a9b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{11660c93-5a86-46b5-95f2-f79abbca54a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data">
+      <UniqueIdentifier>{aa8e8fa6-4cab-4292-9654-a6a8b2bdf2e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utilities">
+      <UniqueIdentifier>{fbf921d5-6cc5-44c9-b274-62587e274e29}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BankSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Global.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="InputLib.cpp">
+      <Filter>Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="StringLib.cpp">
+      <Filter>Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="Validation.cpp">
+      <Filter>Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="ClientDataAccess.cpp">
+      <Filter>DataAccess</Filter>
+    </ClCompile>
+    <ClCompile Include="ClientService.cpp">
+      <Filter>Services</Filter>
+    </ClCompile>
+    <ClCompile Include="LoginScreen.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UserDataAccess.cpp">
+      <Filter>DataAccess</Filter>
+    </ClCompile>
+    <ClCompile Include="UserService.cpp">
+      <Filter>Services</Filter>
+    </ClCompile>
+    <ClCompile Include="TransactionService.cpp">
+      <Filter>Services</Filter>
+    </ClCompile>
+    <ClCompile Include="TransferLogDataAccess.cpp">
+      <Filter>DataAccess</Filter>
+    </ClCompile>
+    <ClCompile Include="MainScreen.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UserScreen.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="TransactionScreen.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="TransferScreen.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Structs.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Enums.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Constants.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Global.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="InputLib.h">
+      <Filter>Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="StringLib.h">
+      <Filter>Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="Validation.h">
+      <Filter>Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="ClientDataAccess.h">
+      <Filter>DataAccess</Filter>
+    </ClInclude>
+    <ClInclude Include="ClientService.h">
+      <Filter>Services</Filter>
+    </ClInclude>
+    <ClInclude Include="LoginScreen.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UserDataAccess.h">
+      <Filter>DataAccess</Filter>
+    </ClInclude>
+    <ClInclude Include="UserService.h">
+      <Filter>Services</Filter>
+    </ClInclude>
+    <ClInclude Include="TransactionService.h">
+      <Filter>Services</Filter>
+    </ClInclude>
+    <ClInclude Include="TransferLogDataAccess.h">
+      <Filter>DataAccess</Filter>
+    </ClInclude>
+    <ClInclude Include="MainScreen.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UserScreen.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="TransactionScreen.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="TransferScreen.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

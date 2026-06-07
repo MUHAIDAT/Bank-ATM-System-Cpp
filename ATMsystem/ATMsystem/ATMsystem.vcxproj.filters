@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Ui">
+      <UniqueIdentifier>{a1549b20-4126-4c8f-ade0-e79d3c6c130a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utilities">
+      <UniqueIdentifier>{b2e001cd-1694-4eb7-9208-35d936dae73b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Services">
+      <UniqueIdentifier>{9a4e53b2-b5eb-480c-8cdb-e60bedc410db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{82658990-bc71-4e5e-9e14-1095db19ebb4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DataAccess">
+      <UniqueIdentifier>{05680437-8472-4c99-9946-86437f5850aa}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ATMsystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Global.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="IntLip.cpp">
+      <Filter>Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="Validation.cpp">
+      <Filter>Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="StrLib.cpp">
+      <Filter>Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="ClientDataAccess.cpp">
+      <Filter>DataAccess</Filter>
+    </ClCompile>
+    <ClCompile Include="ClientServicis.cpp">
+      <Filter>Services</Filter>
+    </ClCompile>
+    <ClCompile Include="LoginScrean.cpp">
+      <Filter>Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="TransactionScreen.cpp">
+      <Filter>Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="MainScreen.cpp">
+      <Filter>Ui</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Enums.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Structs.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Global.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Constants.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IntLib.h">
+      <Filter>Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="Validation.h">
+      <Filter>Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="StrLib.h">
+      <Filter>Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="ClientDataAccess.h">
+      <Filter>DataAccess</Filter>
+    </ClInclude>
+    <ClInclude Include="ClientServicis.h">
+      <Filter>Services</Filter>
+    </ClInclude>
+    <ClInclude Include="LoginScrean.h">
+      <Filter>Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="TransactionScreen.h">
+      <Filter>Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="MainScreen.h">
+      <Filter>Ui</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
